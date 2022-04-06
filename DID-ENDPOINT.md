@@ -1,3 +1,3 @@
-# Welcome to mitum-endpoint-doc’s documentation!
+# Welcome to endpoint documentation!
 
 https://mitum-did-endpoint-doc.readthedocs.io
